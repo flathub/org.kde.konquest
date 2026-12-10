@@ -26,8 +26,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkdegames-26.08.3.tar.xz",
-                    "sha256": "a543fe657621366b4cd9da7cba56a1844f66f8c9cc9fb616f08f0c5513f33d1a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkdegames-26.12.0.tar.xz",
+                    "sha256": "2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -47,8 +47,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/konquest-26.08.3.tar.xz",
-                    "sha256": "d136593d3142de223ffad83dbc20edc7097bbeea411219d0ffac8b4e4f9e4fbf",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/konquest-26.12.0.tar.xz",
+                    "sha256": "59aa23a27da13ca29ddc884c90cda35240139958237b78563215817a1c438fcb",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
